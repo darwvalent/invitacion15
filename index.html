@@ -2,57 +2,159 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Invitación XV Años Diana Valentina</title>
+  <title>Invitación XV Años - Diana Valentina Mejías Moya</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Fuentes mágicas -->
   <link href="https://fonts.googleapis.com/css?family=Great+Vibes|Montserrat:400,700&display=swap" rel="stylesheet">
   <style>
     body {
-      background: radial-gradient(ellipse at top, #a48ddb 40%, #361b54 100%);
-      color: #fff;
-      font-family: 'Montserrat', sans-serif;
       margin: 0; padding: 0;
       min-height: 100vh;
+      background: radial-gradient(ellipse at top, #a48ddb 40%, #361b54 100%);
+      font-family: 'Montserrat', sans-serif;
+      color: #fff;
+      overflow-x: hidden;
+      position: relative;
+    }
+    /* Partículas mágicas */
+    .particles {
+      position: fixed;
+      width: 100vw; height: 100vh;
+      pointer-events: none;
+      top: 0; left: 0;
+      z-index: 0;
+    }
+    .container {
+      max-width: 440px;
+      margin: 48px auto 0 auto;
+      background: rgba(48, 18, 72, 0.96);
+      border-radius: 28px;
+      box-shadow: 0 4px 36px #0007;
+      padding: 2.5rem 1.5rem 2.3rem 1.5rem;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+    }
+    .gold-flower {
+      width: 84px;
+      margin: 0 auto 20px auto;
+      display: block;
+      filter: drop-shadow(0 3px 18px #ffd700bb);
+      animation: shine 2.2s infinite alternate;
+    }
+    @keyframes shine {
+      0% { filter: drop-shadow(0 3px 18px #ffd700bb); }
+      100% { filter: drop-shadow(0 3px 28px #fff7); }
+    }
+    .main-title {
+      font-family: 'Great Vibes', cursive;
+      font-size: 1.22rem;
+      color: #fff;
+      letter-spacing: 1px;
+      text-shadow: 0 0 8px #ffd70033, 0 1px 20px #fff8;
+      margin-bottom: 0.18rem;
+      margin-top: 0.3rem;
+    }
+    .special-invite {
+      font-family: 'Great Vibes', cursive;
+      font-size: 1.9rem;
+      color: #ffd700;
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin-bottom: 0.12rem;
+      text-shadow: 0 2px 18px #fff3, 0 0px 2px #d5b85a;
+    }
+    .diana-name {
+      font-family: 'Great Vibes', cursive;
+      font-size: 2.2rem;
+      color: #ffd700;
+      font-weight: bold;
+      margin: 0.25rem 0 0.8rem 0;
+      letter-spacing: 2px;
+      text-shadow: 0 2px 18px #fff3, 0 0px 2px #d5b85a;
+    }
+    .subtitle {
+      font-size: 1.12rem;
+      font-family: 'Montserrat', sans-serif;
+      color: #ffe688;
+      margin-bottom: 1.1rem;
+    }
+    .details {
+      font-size: 1.11rem;
+      line-height: 1.48;
+      margin-bottom: 1.75rem;
+    }
+    .music-block {
+      margin: 1.3rem 0 1.2rem 0;
+      padding: 0.9rem 0.7rem 1.1rem 0.7rem;
+      background: rgba(49, 22, 70, 0.91);
+      border-radius: 20px;
+      box-shadow: 0 2px 18px #0002;
+      max-width: 320px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .music-note {
+      font-size: 2.3rem;
+      color: #ffd700;
+      text-shadow: 0 0 22px #fff6;
+      margin-bottom: 0.6rem;
+      animation: note-glow 2s infinite alternate;
+    }
+    @keyframes note-glow {
+      0% { text-shadow: 0 0 12px #ffd70066; }
+      100% { text-shadow: 0 0 30px #fff8; }
+    }
+    .music-label {
+      font-size: 1.07rem;
+      color: #ffd700;
+      margin-bottom: 0.5rem;
+      font-family: 'Great Vibes', cursive;
+    }
+    .music-btn {
+      background: linear-gradient(90deg, #ffd700 40%, #a97cff 100%);
+      color: #321e52;
+      font-size: 1.25rem;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      border: none;
+      border-radius: 38px;
+      padding: 15px 38px;
+      box-shadow: 0 3px 22px #0003;
+      cursor: pointer;
+      margin-bottom: 0.38rem;
+      transition: background 0.18s, color 0.15s, transform 0.12s;
+      outline: none;
+    }
+    .music-btn:hover {
+      background: linear-gradient(90deg, #ffe78c 40%, #c3abfa 100%);
+      color: #a48ddb;
+      transform: scale(1.04);
+    }
+    .music-sub {
+      font-size: 0.98rem;
+      color: #fff;
+      margin-top: 0.14rem;
+      opacity: 0.84;
+    }
+    .qr-block {
+      margin: 2.2rem 0 0.2rem 0;
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: flex-start;
-    }
-    .container {
-      max-width: 480px;
-      margin-top: 48px;
-      background: rgba(48, 18, 72, 0.8);
-      border-radius: 20px;
-      box-shadow: 0 4px 28px #0006;
-      padding: 2rem 1.2rem 1.5rem 1.2rem;
-      text-align: center;
-      position: relative;
-    }
-    .gold-flower {
-      width: 100px;
-      margin: 0 auto 20px auto;
-      display: block;
-    }
-    h1 {
-      font-family: 'Great Vibes', cursive;
-      font-size: 2.5rem;
-      color: #ffd700;
-      margin-bottom: 0.5rem;
-    }
-    .subtitle {
-      font-size: 1.3rem;
-      margin-bottom: 1.1rem;
-      font-family: 'Great Vibes', cursive;
-      color: #ffd700;
-    }
-    .qr-block {
-      margin: 1.7rem 0 0.6rem 0;
+      gap: 0.5rem;
     }
     .qr-block img {
-      width: 130px;
+      width: 112px;
       border-radius: 16px;
-      background: #fff;
-      padding: 6px;
-      box-shadow: 0 0 16px #ffd70055;
+      background: transparent;
+      box-shadow: 0 0 22px #ffd70044;
+      margin-bottom: 0.22rem;
+    }
+    .qr-caption {
+      font-size:1.07rem;
+      color: #ffd700;
+      margin-top: -2px;
     }
     .whatsapp-btn {
       background: #25D366;
@@ -61,69 +163,185 @@
       align-items: center;
       justify-content: center;
       border: none;
-      font-size: 1.2rem;
+      font-size: 1.18rem;
       border-radius: 26px;
-      padding: 12px 25px;
-      margin: 18px auto 6px auto;
+      padding: 12px 34px 12px 28px;
+      margin: 15px auto 10px auto;
       cursor: pointer;
-      transition: background 0.2s;
+      transition: background 0.18s;
       text-decoration: none;
       width: fit-content;
+      box-shadow: 0 3px 16px #0002;
+      font-weight: 600;
     }
     .whatsapp-btn:hover {
       background: #1fa855;
     }
-    .lang-block {
-      margin: 2.2rem 0 0.5rem 0;
-    }
     .credits {
-      margin: 1.5rem 0 0 0;
-      font-size: 0.82rem;
-      color: #eee9;
+      margin: 2.2rem 0 0 0;
+      font-size: 0.92rem;
+      color: #eee8;
+      letter-spacing: 1px;
     }
+    /* Bloque inglés */
+    .lang-block {
+      margin: 2.0rem 0 0.5rem 0;
+      border-top: 1px dashed #ffd70033;
+      padding-top: 1.2rem;
+      opacity: 0.98;
+    }
+    .lang-block .en {
+      color:#ffd700; 
+      font-family:'Great Vibes',cursive;
+      font-size:1.13rem;
+      margin-bottom:0.19rem;
+    }
+    .lang-block .diana-name {
+      font-size: 1.27rem;
+      margin-bottom:0.17rem;
+    }
+    /* Responsive */
     @media (max-width: 600px) {
-      .container { margin-top: 16px; padding: 1.2rem 0.4rem 1.3rem 0.4rem; }
-      .gold-flower { width: 70px; }
+      .container { margin-top: 10px; padding: 1.1rem 0.1rem 1.2rem 0.1rem; }
+      .gold-flower { width: 55px; }
+      .qr-block img { width: 74px; }
+      .diana-name { font-size: 1.3rem; }
+      .special-invite { font-size: 1.15rem; }
     }
   </style>
 </head>
 <body>
-  <audio autoplay loop>
-    <source src="assets/flower.mp3" type="audio/mpeg">
+  <!-- Partículas mágicas -->
+  <canvas class="particles" id="particles"></canvas>
+
+  <audio id="bg-music" preload="auto" loop>
+    <source src="flower.mp3" type="audio/mpeg">
     Tu navegador no soporta audio HTML5.
   </audio>
+
   <div class="container">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/6/65/Sundrop_flower_icon.png" alt="Flor dorada" class="gold-flower">
-    <h1>El momento mágico ha llegado</h1>
-    <div class="subtitle">Los padres de <b>Diana Valentina Mejías Moya</b></div>
-    <div>
-      Tienen el honor de invitarte a celebrar sus<br>
+    <img src="flor-dorada.png" alt="Flor dorada" class="gold-flower">
+    <div class="main-title">Cuando una flor cumple 15... la magia florece ✨</div>
+    <div class="special-invite">Invitación Especial</div>
+    <div class="diana-name">Diana Valentina Mejías Moya</div>
+    <div class="subtitle">Sus padres te invitan a celebrar una noche de sueños y magia de los cuentos de hadas.</div>
+    <div class="music-block">
+      <div class="music-note">🎵</div>
+      <div class="music-label" id="music-label">¡Activa la música mágica de la noche!</div>
+      <button class="music-btn" id="music-btn">ACTIVAR MÚSICA</button>
+      <div class="music-sub">(Activa el sonido para una experiencia completa)</div>
+    </div>
+    <div class="details">
       <b>XV Años</b><br>
-      En una noche inspirada en los sueños y la magia de los cuentos de hadas.<br>
       <b>Fecha:</b> Domingo, 24 de agosto de 2025<br>
       <b>Hora:</b> 3:30 p.m.<br>
       <b>Lugar:</b> 20434 Kuykendahl Rd, Spring, TX 77379, Estados Unidos<br>
       <b>Vestimenta:</b> Formal
     </div>
+    <div class="qr-block">
+      <img src="qr-magico.png" alt="QR WhatsApp">
+      <div class="qr-caption">Escanea el QR para confirmar asistencia por WhatsApp</div>
+    </div>
+    <a href="https://wa.me/13465745206?text=Hola,%20deseo%20confirmar%20mi%20asistencia%20a%20los%20XV%20años%20de%20Diana%20Valentina%20Mejías%20Moya." class="whatsapp-btn" target="_blank">
+      Confirmar asistencia por WhatsApp
+    </a>
     <div class="lang-block">
-      <div style="color:#ffd700; font-family:'Great Vibes',cursive;font-size:1.3rem;">The magical moment has arrived</div>
-      <div>The parents of <b>Diana Valentina Mejías Moya</b></div>
-      Are honored to invite you to celebrate her<br>
-      <b>15th Birthday</b><br>
-      In an evening inspired by dreams and the magic of fairy tales.<br>
+      <div class="en">The magical moment has arrived</div>
+      <div class="diana-name">Diana Valentina Mejías Moya</div>
+      The parents of the birthday girl are honored to invite you to her <b>15th Birthday</b> celebration.<br>
+      An evening inspired by dreams and the magic of fairy tales.<br>
       <b>Date:</b> Sunday, August 24th, 2025<br>
       <b>Time:</b> 3:30 p.m.<br>
       <b>Venue:</b> 20434 Kuykendahl Rd, Spring, TX 77379, United States<br>
       <b>Dress code:</b> Formal
     </div>
-    <div class="qr-block">
-      <img src="assets/qr.jpeg" alt="Confirmar WhatsApp QR">
-      <div style="font-size:1.08rem; margin-top:8px;color:#ffd700;">Escanea el QR para confirmar asistencia por WhatsApp</div>
-    </div>
-    <a href="https://wa.me/13465745206?text=Hola,%20confirmo%20mi%20asistencia%20a%20los%20XV%20años%20de%20Diana%20Valentina%20Mejías%20Moya%20🎉" class="whatsapp-btn" target="_blank">
-      Confirmar asistencia por WhatsApp
-    </a>
     <div class="credits">© 2025 Diana Valentina Mejías Moya</div>
   </div>
+  <script>
+    // Música mágica
+    const music = document.getElementById('bg-music');
+    const musicBtn = document.getElementById('music-btn');
+    const musicLabel = document.getElementById('music-label');
+    let playing = false;
+
+    function toggleMusic() {
+      if (music.paused) {
+        music.volume = 0.8;
+        music.play();
+        musicBtn.textContent = 'PAUSAR MÚSICA';
+        musicLabel.textContent = '¡La magia suena en el aire!';
+        playing = true;
+      } else {
+        music.pause();
+        musicBtn.textContent = 'ACTIVAR MÚSICA';
+        musicLabel.textContent = '¡Activa la música mágica de la noche!';
+        playing = false;
+      }
+    }
+
+    musicBtn.addEventListener('click', toggleMusic);
+
+    // Permitir que la primera interacción en la pantalla active la música en móviles
+    document.body.addEventListener('click', function musicAutoStart(e) {
+      if (!playing && music.paused && e.target !== musicBtn) {
+        music.volume = 0.8;
+        music.play();
+        musicBtn.textContent = 'PAUSAR MÚSICA';
+        musicLabel.textContent = '¡La magia suena en el aire!';
+        playing = true;
+      }
+      document.body.removeEventListener('click', musicAutoStart);
+    });
+
+    // Partículas animadas mágicas
+    // Autor: ChatGPT visual touch
+    const canvas = document.getElementById('particles');
+    const ctx = canvas.getContext('2d');
+    let W = window.innerWidth, H = window.innerHeight;
+    canvas.width = W; canvas.height = H;
+
+    function resizeCanvas() {
+      W = window.innerWidth; H = window.innerHeight;
+      canvas.width = W; canvas.height = H;
+    }
+    window.addEventListener('resize', resizeCanvas);
+
+    // Generar partículas doradas suaves
+    const particles = [];
+    for (let i = 0; i < 22; i++) {
+      particles.push({
+        x: Math.random() * W,
+        y: Math.random() * H,
+        r: 2.2 + Math.random() * 3,
+        d: Math.random() * 2 * Math.PI,
+        speed: 0.18 + Math.random() * 0.08,
+        alpha: 0.55 + Math.random() * 0.25,
+      });
+    }
+    function drawParticles() {
+      ctx.clearRect(0, 0, W, H);
+      for (let p of particles) {
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, p.r, 0, 2 * Math.PI);
+        ctx.fillStyle = `rgba(255, 215, 80, ${p.alpha})`;
+        ctx.shadowColor = "#ffd700";
+        ctx.shadowBlur = 15;
+        ctx.fill();
+        ctx.closePath();
+        // movimiento flotante lento
+        p.y += Math.sin(p.d) * p.speed;
+        p.x += Math.cos(p.d) * p.speed;
+        p.d += 0.003 + Math.random() * 0.002;
+        // reubicar partícula si sale del canvas
+        if (p.x < -20 || p.x > W+20 || p.y < -20 || p.y > H+20) {
+          p.x = Math.random() * W;
+          p.y = -20;
+        }
+      }
+      ctx.shadowBlur = 0;
+      requestAnimationFrame(drawParticles);
+    }
+    drawParticles();
+  </script>
 </body>
 </html>
